@@ -52,7 +52,7 @@
     "@babel/cli": "7.28.0",
     "@babel/core": "7.28.0",
     "@babel/generator": "7.8.6",
-    "@babel/parser": "7.9.4",
+    "@babel/parser": "7.29.21",
     "@babel/preset-env": "7.28.0",
     "@babel/template": "7.8.6",
     "@babel/traverse": "7.8.6",
@@ -196,11 +196,11 @@
     "**/webdriver-manager": "12.1.9",
     "@babel/core": "7.28.0",
     "@babel/generator": "7.8.6",
-    "@babel/parser": "7.9.4",
+    "@babel/parser": "7.29.21",
     "@babel/preset-env": "7.28.0",
     "@babel/template": "7.8.6",
     "@babel/traverse": "7.8.6",
-    "@babel/types": "7.8.6",
+    "@babel/types": "7.29.20",
     "**/https-proxy-agent": "5.0.1",
     "**/saucelabs": "7.1.2"
   }
